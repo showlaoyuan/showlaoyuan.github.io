@@ -5,11 +5,15 @@
   <meta name="viewport" content="width=device-width, initial-scale=1.0" />
 
   <title>YUAN GUANGYUAN | Portfolio</title>
-  <meta name="description" content="Portfolio of YUAN GUANGYUAN, a Computer Engineering and Chinese-Korean Translation student interested in AI, bilingual learning tools, financial NLP, and practical project-based learning." />
+  <meta name="description" content="Portfolio of YUAN GUANGYUAN, a Computer Engineering student working on AI, NLP, information retrieval, and software engineering projects." />
 
   <style>
     * {
       box-sizing: border-box;
+    }
+
+    html {
+      scroll-behavior: smooth;
     }
 
     body {
@@ -21,77 +25,100 @@
     }
 
     header {
-      padding: 90px 24px;
+      padding: 88px 24px 80px;
       text-align: center;
       background: linear-gradient(135deg, #eef2ff, #fdf2f8);
     }
 
     header h1 {
-      font-size: 44px;
       margin: 0 0 12px;
       color: #111827;
+      font-size: clamp(2.25rem, 7vw, 2.9rem);
+      line-height: 1.15;
     }
 
     header p {
-      max-width: 820px;
+      max-width: 760px;
       margin: 0 auto;
-      font-size: 18px;
       color: #4b5563;
+      font-size: 18px;
     }
 
     nav {
-      background: white;
-      border-bottom: 1px solid #e5e7eb;
-      text-align: center;
-      padding: 14px;
       position: sticky;
       top: 0;
       z-index: 10;
+      display: flex;
+      flex-wrap: wrap;
+      justify-content: center;
+      gap: 8px 24px;
+      padding: 14px 20px;
+      border-bottom: 1px solid #e5e7eb;
+      background: rgba(255, 255, 255, 0.96);
     }
 
     nav a {
-      margin: 0 14px;
       color: #2563eb;
-      text-decoration: none;
       font-weight: 600;
+      text-decoration: none;
+    }
+
+    nav a:hover,
+    nav a:focus-visible {
+      text-decoration: underline;
+    }
+
+    main {
+      padding-bottom: 24px;
     }
 
     section {
       max-width: 980px;
       margin: 48px auto;
       padding: 0 24px;
+      scroll-margin-top: 76px;
     }
 
     h2 {
-      font-size: 30px;
-      color: #111827;
       margin-bottom: 20px;
-      border-bottom: 1px solid #d1d5db;
       padding-bottom: 10px;
+      border-bottom: 1px solid #d1d5db;
+      color: #111827;
+      font-size: 30px;
+      line-height: 1.3;
     }
 
     .card {
-      background: white;
+      margin-bottom: 22px;
+      padding: 28px;
       border: 1px solid #e5e7eb;
       border-radius: 18px;
-      padding: 28px;
-      margin-bottom: 22px;
+      background: white;
       box-shadow: 0 10px 28px rgba(0, 0, 0, 0.05);
     }
 
     .card h3 {
-      margin-top: 0;
-      font-size: 23px;
+      margin: 0 0 12px;
       color: #111827;
+      font-size: 23px;
+      line-height: 1.35;
+    }
+
+    .card p:last-child {
+      margin-bottom: 0;
+    }
+
+    .tags {
+      margin: 0 0 14px;
     }
 
     .tags span {
       display: inline-block;
+      margin: 5px 5px 5px 0;
+      padding: 7px 12px;
+      border-radius: 999px;
       background: #eef2ff;
       color: #2563eb;
-      padding: 7px 12px;
-      margin: 5px 5px 5px 0;
-      border-radius: 999px;
       font-size: 14px;
       font-weight: 600;
     }
@@ -100,146 +127,184 @@
       color: #2563eb;
     }
 
+    .project-link {
+      display: inline-block;
+      margin-top: 4px;
+      font-weight: 600;
+    }
+
+    .contact-list {
+      margin: 0;
+      padding-left: 20px;
+    }
+
+    .contact-list a {
+      overflow-wrap: anywhere;
+    }
+
     footer {
-      text-align: center;
       padding: 36px 20px;
-      color: #6b7280;
-      background: white;
       border-top: 1px solid #e5e7eb;
+      background: white;
+      color: #6b7280;
+      text-align: center;
     }
 
     @media (max-width: 640px) {
-      header h1 {
-        font-size: 34px;
+      header {
+        padding: 62px 20px 56px;
       }
 
-      nav a {
-        display: inline-block;
-        margin: 6px 8px;
+      header p {
+        font-size: 16px;
+      }
+
+      nav {
+        gap: 6px 18px;
+        padding: 12px 16px;
+      }
+
+      section {
+        margin: 34px auto;
+        padding: 0 16px;
+      }
+
+      h2 {
+        font-size: 26px;
       }
 
       .card {
-        padding: 22px;
+        padding: 21px;
+        border-radius: 14px;
+      }
+
+      .card h3 {
+        font-size: 21px;
       }
     }
   </style>
 </head>
 
 <body>
-
   <header>
-    <h1>Hi, I'm 원광원 (YUAN GUANGYUAN)</h1>
+    <h1>YUAN GUANGYUAN</h1>
     <p>
-      Computer Engineering and Chinese-Korean Translation student at Korea University of Foreign Studies.
-      I am interested in Artificial Intelligence, bilingual learning tools, financial NLP, and practical
-      project-based learning.
+      Computer Engineering, Hankuk University of Foreign Studies<br />
+      Artificial Intelligence · Natural Language Processing · Information Retrieval · Software Engineering
     </p>
   </header>
 
-  <nav>
+  <nav aria-label="Primary navigation">
     <a href="#about">About</a>
-    <a href="#experience">Experience</a>
+    <a href="#interests">Interests</a>
     <a href="#projects">Projects</a>
-    <a href="#goal">Goal</a>
     <a href="#contact">Contact</a>
   </nav>
 
-  <section id="about">
-    <h2>About Me</h2>
-    <div class="card">
-      <p>
-        I am interested in how AI and language technologies can support real learning situations,
-        especially for students who study in multilingual environments.
-      </p>
-      <p>
-        With a background in both Computer Engineering and Chinese-Korean Translation, I am currently
-        building project experience through web page editing, GitHub Pages deployment, financial NLP
-        data processing, and AI-assisted development practice.
-      </p>
-    </div>
-  </section>
-
-  <section id="experience">
-    <h2>Project Experience</h2>
-    <div class="card tags">
-      <span>Python project practice</span>
-      <span>Basic HTML / CSS editing</span>
-      <span>GitHub README writing</span>
-      <span>GitHub Pages deployment</span>
-      <span>Financial NLP dataset processing</span>
-      <span>FPB / FiQA / FinQA</span>
-      <span>Basic FinBERT experiment practice</span>
-      <span>Hansorri website improvement</span>
-      <span>SEO / GEO optimization practice</span>
-      <span>AI-assisted coding workflow</span>
-    </div>
-  </section>
-
-  <section id="projects">
-    <h2>Projects</h2>
-
-   <div class="card">
-  <h3>Hansorri — Korean Classroom Learning Assistant Prototype</h3>
-  <div class="tags">
-    <span>Team project</span>
-    <span>Korean classroom support</span>
-    <span>Prototype</span>
-    <span>Website improvement practice</span>
-  </div>
-  <p>
-    Hansorri is a team project that I am working on with a friend. It is a Korean classroom
-    learning assistant prototype designed to help learners better understand class content,
-    review key information, and organize learning records.
-  </p>
-  <p>
-    The project has not been officially launched yet. My current work mainly focuses on
-    improving the project website draft, refining homepage content, making basic UI adjustments,
-    and practicing SEO/GEO-related optimization with the help of AI coding tools.
-  </p>
-</div>
-
-    <div class="card">
-      <h3>Financial NLP Capstone Project</h3>
-      <div class="tags">
-        <span>Financial NLP</span>
-        <span>Dataset processing</span>
-        <span>Sentiment analysis practice</span>
-        <span>FinBERT practice</span>
+  <main>
+    <section id="about">
+      <h2>About</h2>
+      <div class="card">
+        <p>
+          I work on multilingual language systems, information retrieval, and practical software products.
+          Current project experience includes evidence-based RAG evaluation, financial NLP data pipelines,
+          and product localization for a live classroom translation service.
+        </p>
       </div>
-      <p>
-        This is my current graduation capstone project related to financial text analysis and
-        Large Language Models. The project uses financial NLP datasets such as FPB, FiQA,
-        and FinQA.
-      </p>
-      <p>
-        My work mainly focuses on dataset organization, unified data formatting, basic sentiment
-        analysis experiments, FinBERT-related training/evaluation practice, and project documentation.
-      </p>
-    </div>
-  </section>
+    </section>
 
-  <section id="goal">
-    <h2>Academic Goal</h2>
-    <div class="card">
-      <p>
-        I plan to continue improving my practical skills in Artificial Intelligence and Natural Language
-        Processing, especially in multilingual learning support tools and financial NLP applications.
-      </p>
-    </div>
-  </section>
+    <section id="interests">
+      <h2>Technical Interests</h2>
+      <div class="card tags">
+        <span>Artificial Intelligence</span>
+        <span>Natural Language Processing</span>
+        <span>Information Retrieval</span>
+        <span>Software Engineering</span>
+      </div>
+    </section>
 
-  <section id="contact">
-    <h2>Contact</h2>
-    <div class="card">
-      <p>Email: <a href="mailto:yuanguangyuan521@gmail.com">yuanguangyuan521@gmail.com</a></p>
-      <p>GitHub: <a href="https://github.com/showlaoyuan">github.com/showlaoyuan</a></p>
-      <p>Portfolio Website: <a href="https://showlaoyuan.github.io/">showlaoyuan.github.io</a></p>
-    </div>
-  </section>
+    <section id="projects">
+      <h2>Selected Projects</h2>
+
+      <article class="card">
+        <h3>Multilingual RAG for Korean University Administrative Documents</h3>
+        <div class="tags">
+          <span>Multilingual RAG</span>
+          <span>Information Retrieval</span>
+          <span>QA Evaluation</span>
+        </div>
+        <p>
+          A continuing graduation thesis research project for processing Korean university administrative
+          documents and answering Chinese or Korean questions. The implemented pipeline uses multilingual
+          embeddings, school-filtered Top-5 retrieval, LLM-based Chinese answer generation, and source,
+          page, and chunk references.
+        </p>
+        <p>
+          A frozen 30-question bilingual baseline produced 13 Correct, 7 Partial, and 10 Wrong answers.
+          The repository includes manual review, evidence-level error analysis, and a documented negative
+          retrieval experiment, while the project continues as graduation thesis research.
+        </p>
+        <a class="project-link" href="https://github.com/showlaoyuan/multilingual-korean-university-rag">View repository</a>
+      </article>
+
+      <article class="card">
+        <h3>Financial NLP Data and Evaluation</h3>
+        <div class="tags">
+          <span>Financial NLP</span>
+          <span>Data Processing</span>
+          <span>Model Evaluation</span>
+        </div>
+        <p>
+          In the original team capstone, my role covered data preparation and checks, experiment execution,
+          and result organization. Model training and the overall system design were handled by other team
+          members.
+        </p>
+        <p>
+          After the capstone, I independently reorganized and completed the data-processing and evaluation
+          workflow documented in this repository, including prompt A/B tests, a comparison of two API
+          model-and-prompt configurations, result records, and reproducibility documentation. A total of
+          14,755 records from FPB, FiQA-SA, FinQA, and financial-mmlu-ko were processed and validated; the
+          comparison itself used a fixed 800-record pilot set. The analysis covers accuracy, format
+          compliance, latency, and estimated cost.
+        </p>
+        <a class="project-link" href="https://github.com/showlaoyuan/capstone_financial_nlp">View repository</a>
+      </article>
+
+      <article class="card">
+        <h3>Hansorri — Co-founder, Product &amp; Chinese Localization</h3>
+        <div class="tags">
+          <span>Live Product</span>
+          <span>Chinese Localization</span>
+          <span>Product Testing</span>
+        </div>
+        <p>
+          Hansorri is a live Korean-to-Chinese classroom translation product currently used by customers in
+          Korea. It supports real-time lecture translation, online-class and audio-file translation, searchable
+          course archives, exportable bilingual notes, and picture-in-picture captions.
+        </p>
+        <p>
+          My work covers product planning, Chinese localization, UI/UX feedback, product testing, and
+          iteration. The core translation engine and wider software system are developed collaboratively by
+          the team rather than presented as individual work.
+        </p>
+        <a class="project-link" href="https://hansorri.com/">Visit Hansorri</a>
+      </article>
+    </section>
+
+    <section id="contact">
+      <h2>Links and Contact</h2>
+      <div class="card">
+        <ul class="contact-list">
+          <li><a href="https://github.com/showlaoyuan">GitHub</a></li>
+          <li><a href="https://hansorri.com/">Hansorri</a></li>
+          <li><a href="mailto:yuanguangyuan521@gmail.com">yuanguangyuan521@gmail.com</a></li>
+        </ul>
+      </div>
+    </section>
+  </main>
 
   <footer>
     © 2026 YUAN GUANGYUAN. Built with GitHub Pages.
   </footer>
-
 </body>
 </html>
