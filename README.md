@@ -8,9 +8,9 @@ Computer Engineering at Hankuk University of Foreign Studies. Working on multili
 
 ## Selected Projects
 
-### [Multilingual RAG for Korean University Administrative Documents](https://github.com/showlaoyuan/multilingual-korean-university-rag)
+### [HUFS Academic Assistant | Multilingual Evidence-Grounded RAG](https://github.com/showlaoyuan/hufs-academic-assistant)
 
-A continuing graduation thesis research project that makes Korean university administrative documents easier to search with Chinese and Korean questions. The implemented pipeline combines multilingual embeddings, school-filtered retrieval, LLM-based Chinese answer generation, source citations, a frozen bilingual QA evaluation, and evidence-level error analysis.
+An undergraduate thesis project completed in December 2026 for Chinese, Korean, and English academic-administration questions at Hankuk University of Foreign Studies. The system retrieves Korean official evidence, generates answers with numbered citations, displays original passages with PDF and printed-page references, and withholds confirmation when evidence is insufficient. Formal evaluation covers 96 questions across 32 intents, with E5 retrieval achieving 73.8% designated-evidence Success@5. The public archive includes source code, a redacted thesis, sanitized evaluation results, and a runnable demo using fictional data.
 
 ### [Financial NLP Data and Evaluation](https://github.com/showlaoyuan/capstone_financial_nlp)
 
